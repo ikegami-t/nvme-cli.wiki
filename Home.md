@@ -1,0 +1,6 @@
+Welcome to the nvme-cli wiki!
+# OCP documentation links
+* v1.0.3: https://www.opencompute.org/documents/nvme-cloud-ssd-specification-v1-0-3-pdf
+* v2.0 r21: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-0r21-pdf
+* v2.5: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-5-pdf
+* v2.6.2: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-6-2-pdf
