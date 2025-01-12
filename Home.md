@@ -4,3 +4,5 @@ Welcome to the nvme-cli wiki!
 * v2.0 r21: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-0r21-pdf
 * v2.5: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-5-pdf
 * v2.6.2: https://www.opencompute.org/documents/datacenter-nvme-ssd-specification-v2-6-2-pdf
+# Arch Linux
+* Solid state drive/NVMe: https://wiki.archlinux.org/title/Solid_state_drive/NVMe#Samsung
